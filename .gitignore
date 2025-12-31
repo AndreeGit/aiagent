@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Private
+.env
+
+# JetBrains IDE
+.idea/
+
+# Betriebssysteme
+.DS_Store
+Thumbs.db
+
+# Test & Coverage
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Typ-Checker Cache
+.mypy_cache/
+.ruff_cache/
